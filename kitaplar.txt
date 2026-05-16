@@ -1,0 +1,6 @@
+iki_sehrin_hikayesi charles_dickens 123 300.00 1859
+anna_karenina tolstoy 123 300.00 1878
+nisanli anton_cehov 234 68.00 1903
+memleket_hikayeleri refik_halit_karay 234 135.00 1919
+cesur_yeni_dunya aldous_huxley 345 132.03 1932
+fahrenheit ray_bradbury 345 284.49 1953
